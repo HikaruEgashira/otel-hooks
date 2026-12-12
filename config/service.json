@@ -1,0 +1,8 @@
+{
+  "$schema": "https://z4k4vysh5be2tps2kbiawavwh40tuyee.lambda-url.ap-northeast-1.on.aws/schema/93d0ec079cb770deb9187554/service.schema.json",
+  "service": "HikaruEgashira/otel-hooks",
+  "environment": "staging",
+  "telemetry": {
+    "enabled": true
+  }
+}
