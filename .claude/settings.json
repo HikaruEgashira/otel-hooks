@@ -1,9 +1,4 @@
 {
-  "permissions": {
-    "deny": [
-      "Bash(gh release create:*)"
-    ]
-  },
   "hooks": {
     "Stop": [
       {
