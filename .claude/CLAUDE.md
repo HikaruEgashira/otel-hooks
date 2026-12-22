@@ -1,6 +1,6 @@
 # otel-hooks
 
-CLI/hook tool that records AI coding tool operations as OpenTelemetry traces. v0.13.1
+CLI/hook tool that records AI coding tool operations as OpenTelemetry traces. See `project.version` in [pyproject.toml](../pyproject.toml) for the current version.
 
 ## Architecture
 
@@ -53,4 +53,4 @@ Config: `config.load_config()` → merged settings → `create_provider(name, co
 
 ## Tests
 
-7 test files under `tests/`: integration, payload adapter, domain, provider, runtime state, registry, factory
+See [tests/](../tests/) for the current test suite.
