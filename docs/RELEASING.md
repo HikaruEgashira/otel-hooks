@@ -21,11 +21,13 @@ uv lock
 git add pyproject.toml uv.lock
 git commit -m "chore: bump version to X.Y.Z"
 
-# 4. Tag the release
-git tag vX.Y.Z
+# 4. Push the release branch and merge the version bump through a PR
+git push -u origin HEAD
 
-# 5. Push commit and tag
-git push --tags
+# 5. After merge, tag the verified version-bump commit on main
+git fetch origin main
+git tag vX.Y.Z <merged-commit-sha>
+git push origin refs/tags/vX.Y.Z
 ```
 
 ## CI Pipeline
